@@ -4,7 +4,7 @@ kill_signal = 'SIGTERM'
 kill_timeout = 180
 
 [build]
-image = 'ghcr.io/flow-steward/flow-steward-compact@sha256:ba5bff8ea8aaec21feba6c754775f0bc6005f0077817564e31f52bbc2978bb2b'
+image = 'ghcr.io/flow-steward/flow-steward-compact@sha256:ac3673885a3c62ebd79b426ce78ca11b196baee2edba187a7751a9b0e62fff02'
 
 [env]
 PORT = '8080'

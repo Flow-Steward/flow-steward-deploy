@@ -8,7 +8,7 @@ services:
     region: frankfurt
     plan: 1c-2g
     image:
-      url: ghcr.io/flow-steward/flow-steward-postgres@sha256:0b6b9bd768a2910cf22d62a1f8d9d4f8d3e9383399289a04c2532368d1e242c9
+      url: ghcr.io/flow-steward/flow-steward-postgres@sha256:176e6b4cfb6fc5d88ac9d865ccd2eda960b2ee897abe2e049c272293adc220cd
     disk:
       name: postgres-data
       mountPath: /var/lib/postgresql/data
@@ -46,7 +46,7 @@ services:
     region: frankfurt
     plan: 2c-4g
     image:
-      url: ghcr.io/flow-steward/flow-steward-compact@sha256:ba5bff8ea8aaec21feba6c754775f0bc6005f0077817564e31f52bbc2978bb2b
+      url: ghcr.io/flow-steward/flow-steward-compact@sha256:ac3673885a3c62ebd79b426ce78ca11b196baee2edba187a7751a9b0e62fff02
     healthCheckPath: /health/ready
     # A user's one-click installation must not redeploy on every upstream push.
     autoDeployTrigger: 'off'
