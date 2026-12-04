@@ -2,7 +2,7 @@
 # Proxy: HTTPS 443 -> HTTP 172.17.0.1:3000, path /.
 services:
   postgres:
-    image: ghcr.io/flow-steward/flow-steward-postgres@sha256:7a3fdc78fc6c54de54bd39b789d56f16309f485f0f6606e1fe58920a712d778c
+    image: ghcr.io/flow-steward/flow-steward-postgres@sha256:877a80670f3a32c237217f6e9b22789b9c61efa25a1984738f59cd2263c54915
     restart: unless-stopped
     environment:
       POSTGRES_DB: flow_steward
@@ -36,7 +36,7 @@ services:
       timeout: 5s
       retries: 60
   compact:
-    image: ghcr.io/flow-steward/flow-steward-compact@sha256:3d1364e2a7042cb755cc2e22cd9595188e37f0b86357d72912b08d72f59b2dd0
+    image: ghcr.io/flow-steward/flow-steward-compact@sha256:b17163194361c179d23dc0f0e072d192e795264373aa0dae98e1e11c7aad5269
     restart: unless-stopped
     stop_grace_period: 180s
     depends_on:
