@@ -4,7 +4,7 @@ kill_signal = 'SIGINT'
 kill_timeout = 60
 
 [build]
-image = 'ghcr.io/flow-steward/flow-steward-postgres@sha256:877a80670f3a32c237217f6e9b22789b9c61efa25a1984738f59cd2263c54915'
+image = 'ghcr.io/flow-steward/flow-steward-postgres@sha256:9e338a6b3f0d4bbc7b50f70cd53d5c4a53130882aa5e4c293282e7873a6d1bc0'
 
 [env]
 PGDATA = '/var/lib/postgresql/data/pgdata'
